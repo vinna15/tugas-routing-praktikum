@@ -27,6 +27,7 @@ class HalamanUtama extends StatelessWidget {
                       menu: menus.menu[index], 
                       harga: menus.harga[index],
                       gambar: menus.image[index],
+                      deskripsi: menus.deskripsi[index],
                       ),
                     )
                   );

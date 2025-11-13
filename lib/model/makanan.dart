@@ -8,4 +8,11 @@ class Makanan {
       'assets/images/seblak (2).jpg',
       'assets/images/lontong.jpg'
   ];
+  var deskripsi = [
+    'Nasi padang lengkap dengan rendang, sambal ijo, dan sayur daun singkong.',
+    'Soto ayam hangat dengan kuah gurih dan suwiran ayam kampung.',
+    'Bakso sapi urat dengan kuah kaldu dan pangsit renyah.',
+    'Seblak pedas khas Bandung dengan kerupuk dan topping sosis.',
+    'Lontong sayur dengan kuah santan gurih dan sambal terasi.',
+  ];
 }
